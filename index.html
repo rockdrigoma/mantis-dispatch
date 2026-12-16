@@ -35,12 +35,12 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="hero-container">
-            <div class="badge">🚀 macOS Native • Sub-50ms Precision & Background Daemon</div>
+            <div class="badge">🚀 v1.1.0 • Multi-Automation • Apple Notarized macOS App</div>
             <h1 class="hero-title">
                 Automate Any WhatsApp Dispatch or Booking on Schedule.
             </h1>
             <p class="hero-subtitle">
-                From daily team standups and client appointment reminders to high-stakes court reservations. Schedule once, and native macOS background automation delivers your messages with second-level precision.
+                Create and manage multiple independent automations across different chats, messages, and times. Schedule once, and native per-job macOS <code>launchd</code> daemons deliver every message with sub-50ms precision—even when the app is closed.
             </p>
             <div class="hero-cta">
                 <a href="https://github.com/rockdrigoma/whatsapp-scheduler/releases/latest/download/Scheduler-for-WhatsApp.dmg" class="btn btn-primary btn-lg">
@@ -51,10 +51,10 @@
                 </a>
             </div>
             <div class="hero-guarantee">
+                <span>✅ Apple Developer ID Signed & Notarized</span> • 
                 <span>🛡️ 7-Day Unlimited Free Trial</span> • 
                 <span>🚫 No Credit Card Required</span> • 
-                <span>🔒 100% Local & Private</span> • 
-                <span>🍏 macOS Sonoma, Sequoia & Ventura Ready</span>
+                <span>🔒 100% Local & Private</span>
             </div>
             <div class="hero-preview">
                 <div class="mac-window">
@@ -124,29 +124,29 @@
                 <button class="screen-tab-btn active" onclick="switchScreenshot('schedule', this)">
                     <span class="tab-icon">💬</span>
                     <span class="tab-label">
-                        <strong>Schedule & Recurrence</strong>
-                        <small>3-Step Setup & Precision Timing</small>
+                        <strong>Multi-Automation & Schedule</strong>
+                        <small>Sidebar Manager & 3-Step Setup</small>
                     </span>
                 </button>
                 <button class="screen-tab-btn" onclick="switchScreenshot('court', this)">
                     <span class="tab-icon">🎾</span>
                     <span class="tab-label">
                         <strong>Slot & Court Sniping</strong>
-                        <small>Instant Sub-50ms Unlock Dispatch</small>
+                        <small>Instant #main DOM Unlock Dispatch</small>
                     </span>
                 </button>
                 <button class="screen-tab-btn" onclick="switchScreenshot('protection', this)">
                     <span class="tab-icon">🔒</span>
                     <span class="tab-label">
                         <strong>Protection & Auto-Wake</strong>
-                        <small>Time Windows & Sleep Safeguards</small>
+                        <small>Per-Job Windows & Wake Target</small>
                     </span>
                 </button>
                 <button class="screen-tab-btn" onclick="switchScreenshot('activity', this)">
                     <span class="tab-icon">📋</span>
                     <span class="tab-label">
                         <strong>Live Activity Console</strong>
-                        <small>Sub-50ms Audit & Realtime Logs</small>
+                        <small>Per-Job Audit & Realtime Logs</small>
                     </span>
                 </button>
             </div>
@@ -159,51 +159,52 @@
                 
                 <div class="screen-caption-box">
                     <div id="screenInfoSchedule" class="screen-info active">
-                        <div class="screen-info-badge">Step-by-Step Guided Setup</div>
-                        <h3>Streamlined 3-Step Scheduling</h3>
-                        <p>Never wonder what to configure next. The interface guides you clearly from connecting your local WhatsApp session, to setting target recipients and messages, to locking in your recurrence pattern and exact dispatch time.</p>
+                        <div class="screen-info-badge">Multi-Automation Sidebar & Setup</div>
+                        <h3>Multiple Independent Automations</h3>
+                        <p>Manage separate schedules for standups, client reminders, and bookings from the Automations sidebar—create, duplicate, delete, and toggle each job independently. Smart dirty-state <strong>Save changes</strong> buttons warn before overwriting active schedules.</p>
                         <div class="screen-feature-chips">
-                            <span class="chip">💾 Save Schedule Persistence</span>
+                            <span class="chip">📋 Automations Sidebar (+ New / Duplicate)</span>
+                            <span class="chip">💾 Smart Save Changes & Overwrite Guard</span>
                             <span class="chip amber">▶ Test Send Verification</span>
-                            <span class="chip green">⚡ One-Click Activate Schedule</span>
-                            <span class="chip">⏳ Live Spin-Wait Timer</span>
-                            <span class="chip">🔁 Weekdays / Daily / Custom Recurrence</span>
+                            <span class="chip green">⚡ Per-Job Activate / Stop</span>
+                            <span class="chip">⏳ Live Timer</span>
+                            <span class="chip">🔁 Daily / Weekdays / Custom / Monthly</span>
                         </div>
                     </div>
 
                     <div id="screenInfoCourt" class="screen-info">
                         <div class="screen-info-badge">First-Come Booking Sniping</div>
-                        <h3>Sub-50ms Lockout Bypassing</h3>
-                        <p>Pre-arm court reservations and studio bookings hours in advance. When the admin unlocks the group at the exact split-second, Scheduler for WhatsApp detects the enabled input and injects your booking payload in under 38 milliseconds via native OS clipboard.</p>
+                        <h3>Sub-50ms #main DOM Unlock Detection</h3>
+                        <p>Pre-arm court reservations and studio bookings ahead of time. A <code>#main</code>-scoped <code>MutationObserver</code> watches only the active chat composer—never misreading sidebar inputs—while 2-minute overlap protection and a cross-process Chrome profile lock keep simultaneous schedules conflict-free.</p>
                         <div class="screen-feature-chips">
-                            <span class="chip green">⚡ Instant DOM Unlock Detection</span>
-                            <span class="chip">🎾 Padel, Tennis, Golf & Gym Slots</span>
-                            <span class="chip">⏱️ Precision Millisecond Dispatches</span>
-                            <span class="chip">🍎 Apple Silicon & Intel Native</span>
+                            <span class="chip green">⚡ #main-Scoped DOM Unlock Detection</span>
+                            <span class="chip">🛡️ 2-Min Overlap Protection</span>
+                            <span class="chip">🔒 Cross-Process Chrome Profile Lock</span>
+                            <span class="chip">🍎 Apple Silicon Native</span>
                         </div>
                     </div>
 
                     <div id="screenInfoProtection" class="screen-info">
-                        <div class="screen-info-badge">Safeguards & Power Management</div>
-                        <h3>Hardware Auto-Wake & Sleep Protection</h3>
-                        <p>Worry-free automation even when away from your desk. Built-in time window guardrails and automatic missed-schedule aborts ensure no stale messages fire on wake, while hardware RTC auto-wake safely wakes your Mac 2 minutes ahead of time.</p>
+                        <div class="screen-info-badge">Per-Job Safeguards & Power Management</div>
+                        <h3>Per-Job Time Windows & Wake Target</h3>
+                        <p>Configure independent allowed sending windows per automation alongside a built-in Missed Schedule Guard. Pick a specific automation—or let the app track the earliest active one—to drive macOS <code>pmset</code> Hardware Auto-Wake, with automatic safeguards for Monthly schedules and synced <strong>Save changes</strong>.</p>
                         <div class="screen-feature-chips">
-                            <span class="chip green">⚡ macOS pmset RTC Auto-Wake</span>
-                            <span class="chip">🛡️ Missed-Schedule Auto-Abort</span>
-                            <span class="chip">⏰ Target Time-Window Restrictions</span>
-                            <span class="chip">🔒 100% Local POSIX 0700 Storage</span>
+                            <span class="chip">🛡️ Per-Automation Time Windows</span>
+                            <span class="chip green">⚡ Selectable / Earliest-Active pmset Wake</span>
+                            <span class="chip">📅 Monthly Auto-Wake Safeguard</span>
+                            <span class="chip">💾 Synced Save Changes</span>
                         </div>
                     </div>
 
                     <div id="screenInfoActivity" class="screen-info">
                         <div class="screen-info-badge">Real-Time Execution Logs</div>
-                        <h3>Sub-Millisecond Audit Trail</h3>
-                        <p>Watch execution in real-time or review past dispatches. The Activity Console logs every stage of dispatch with microsecond timestamps: Chrome connection, DOM search, clipboard injection, and server receipt acknowledgment.</p>
+                        <h3>Per-Job Sub-50ms Audit Trail</h3>
+                        <p>Watch execution live or inspect headless background runs in <code>launchd_stdout.log</code>. Every dispatch logs its automation ID (<code>--job-id</code>), profile lock acquisition, DOM unlock detection, clipboard injection latency, and per-job daemon status.</p>
                         <div class="screen-feature-chips">
-                            <span class="chip">🕒 Microsecond Audit Timestamps</span>
-                            <span class="chip green">⚡ 37.8ms Measured End-to-End Latency</span>
+                            <span class="chip">🏷️ Per-Job --job-id Audit Logs</span>
+                            <span class="chip green">⚡ Sub-50ms End-to-End Latency</span>
                             <span class="chip">📁 Instant Log Folder Access</span>
-                            <span class="chip">🛡️ Headless Execution Support</span>
+                            <span class="chip">🛡️ Headless launchd Execution</span>
                         </div>
                     </div>
                 </div>
@@ -216,50 +217,44 @@
         <div class="section-container">
             <div class="section-header">
                 <h2>Engineered for Unmatched Speed & Reliability</h2>
-                <p>Designed for power users, solo professionals, busy teams, and sports coordinators.</p>
+                <p>Built for multi-schedule workflows, solo professionals, busy teams, and competitive bookings.</p>
             </div>
 
             <div class="grid-3">
                 <div class="card">
-                    <div class="card-icon">⚡</div>
-                    <h3>Sub-50ms DOM Detection</h3>
-                    <p>When group restrictions lift at 8:00:00 AM, the engine instantly detects input unlock and injects your payload within milliseconds via OS clipboard.</p>
+                    <div class="card-icon">📋</div>
+                    <h3>Multiple Independent Automations</h3>
+                    <p>Create, duplicate, and manage unlimited automations in the sidebar—each with its own chat, message, recurrence, and dedicated macOS <code>launchd</code> LaunchAgent.</p>
                 </div>
 
                 <div class="card">
-                    <div class="card-icon">🕒</div>
-                    <h3>macOS Background Scheduling</h3>
-                    <p>Integrates directly with Apple's native <code>launchd</code> daemon. Your dispatches trigger automatically even if the app window is closed.</p>
+                    <div class="card-icon">⚡</div>
+                    <h3>Sub-50ms DOM Unlock Detection</h3>
+                    <p>When admin restrictions lift at 8:00:00 AM, our <code>#main</code>-scoped <code>MutationObserver</code> detects the composer unlock immediately and dispatches via native OS clipboard.</p>
                 </div>
 
                 <div class="card">
                     <div class="card-icon">🔒</div>
-                    <h3>100% Local & Private</h3>
-                    <p>Your WhatsApp session and credentials stay strictly on your Mac in secure POSIX 0700 storage. Zero external servers, zero telemetry.</p>
+                    <h3>Overlap Protection & Profile Lock</h3>
+                    <p>Blocks scheduling two active automations within 2 minutes on overlapping days and uses a cross-process file lock so Chrome's WhatsApp profile never collides.</p>
                 </div>
 
                 <div class="card">
-                    <div class="card-icon">🔁</div>
-                    <h3>Flexible Recurrence</h3>
-                    <p>Schedule one-off dispatches, Weekdays (Mon–Fri), custom selected days (e.g. Mon/Wed/Fri), or recurring monthly schedules.</p>
+                    <div class="card-icon">⏰</div>
+                    <h3>Selectable Hardware Auto-Wake</h3>
+                    <p>Pick a specific automation or the earliest active job to program macOS <code>pmset</code> RTC wake 2 minutes early, with built-in safeguards for Monthly schedules.</p>
                 </div>
 
                 <div class="card">
                     <div class="card-icon">🛡️</div>
-                    <h3>Time-Window Guardrails</h3>
-                    <p>Built-in time guards ensure messages are only dispatched during your authorized target windows, eliminating accidental triggers.</p>
+                    <h3>Per-Job Time Windows & Smart Save</h3>
+                    <p>Set per-automation allowed time windows and rely on the Missed Schedule Guard. Dirty-state <strong>Save changes</strong> prevents accidental active schedule overwrites or lost edits.</p>
                 </div>
 
                 <div class="card">
-                    <div class="card-icon">⚡</div>
-                    <h3>Hardware Auto-Wake</h3>
-                    <p>Configures macOS hardware RTC timers (<code>pmset</code>) to wake your sleeping Mac 2 minutes prior to dispatch automatically.</p>
-                </div>
-
-                <div class="card">
-                    <div class="card-icon">🎨</div>
-                    <h3>Authentic Dark Mode UI</h3>
-                    <p>A sleek, native desktop interface crafted with WhatsApp's exact dark aesthetic for seamless, distraction-free configuration.</p>
+                    <div class="card-icon">🍏</div>
+                    <h3>100% Local, Private & Notarized</h3>
+                    <p>Developer ID signed and Apple Notarized. Your WhatsApp session and configs stay strictly on your Mac in POSIX <code>0700</code>/<code>0600</code> storage—zero servers, zero telemetry.</p>
                 </div>
             </div>
         </div>
@@ -281,13 +276,13 @@
                 </div>
                 <div class="step-card">
                     <div class="step-number">2</div>
-                    <h3>Set Target & Time</h3>
-                    <p>Enter your target group/chat name, message text, and exact scheduled time (e.g., <code>07:59:59</code>).</p>
+                    <h3>Create & Configure Automations</h3>
+                    <p>Name your automation, enter the target chat, message, and exact send time (e.g., <code>08:00:00</code>)—and click <strong>+ New</strong> in the sidebar anytime to add more.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">3</div>
-                    <h3>Arm & Relax</h3>
-                    <p>Click <strong>macOS Schedule</strong>. The background daemon handles the rest with precision timing.</p>
+                    <h3>Activate & Close</h3>
+                    <p>Click <strong>⚡ Activate Schedule</strong> (each automation gets its own background LaunchAgent—you can safely close the app).</p>
                 </div>
             </div>
         </div>
@@ -312,12 +307,12 @@
 
                 <ul class="pricing-features">
                     <li>✅ Instant Pro Serial Key Delivery</li>
-                    <li>✅ Unlimited Scheduled Dispatches</li>
-                    <li>✅ Sub-50ms Fast Input DOM Engine</li>
-                    <li>✅ Native macOS Background Service</li>
-                    <li>✅ Custom Recurrence & Time Windows</li>
-                    <li>✅ Free Lifetime Updates</li>
-                    <li>✅ Priority Developer Support</li>
+                    <li>✅ Multiple Independent Automations & Per-Job Daemons</li>
+                    <li>✅ Sub-50ms #main DOM Unlock Engine</li>
+                    <li>✅ Overlap Protection & Selectable Hardware Auto-Wake</li>
+                    <li>✅ Custom Recurrence & Per-Job Time Windows</li>
+                    <li>✅ Apple Notarized macOS App (v1.1.0)</li>
+                    <li>✅ Free Lifetime Updates & Priority Support</li>
                 </ul>
 
                 <!-- CHECKOUT BUTTON -->
@@ -355,8 +350,12 @@
                     <p>Yes, absolutely. Scheduler for WhatsApp works with any individual contact, community channel, or group chat. Whether you are automating morning team standups, sending client session reminders, scheduling midnight birthday wishes, or securing competitive sports courts, the scheduler executes with exact timing.</p>
                 </div>
                 <div class="faq-item">
+                    <h4>Can I schedule multiple messages to different chats and times?</h4>
+                    <p>Yes! Use the <strong>Automations</strong> sidebar to create, duplicate, and manage multiple independent automations—each with its own target chat, message, time, recurrence, and macOS <code>launchd</code> LaunchAgent. Active schedules on overlapping days are spaced at least 2 minutes apart, and a cross-process Chrome profile lock prevents concurrent runs from colliding.</p>
+                </div>
+                <div class="faq-item">
                     <h4>What happens if my Mac is asleep? Does it support Auto-Wake?</h4>
-                    <p>Yes! The app features built-in macOS Hardware Auto-Wake powered by <code>pmset</code>. It programs your Mac's internal RTC hardware clock to automatically power on and wake your machine 2 minutes before your scheduled send time (requires keeping your Mac connected to its power adapter). You can also safely close the app window and let Apple's native <code>launchd</code> daemon handle execution in the background.</p>
+                    <p>Yes! In the <strong>Protection</strong> tab, you can enable macOS Hardware Auto-Wake powered by <code>pmset</code> and choose either a specific automation or the earliest active non-Monthly automation as the wake target. While your Mac is <strong>logged in and asleep</strong> (connected to power), it wakes 2 minutes before dispatch and runs via <code>launchd</code> in the background. Note: if a Mac is completely shut down, macOS stops at the login screen before user LaunchAgents can start.</p>
                 </div>
                 <div class="faq-item">
                     <h4>Is my WhatsApp data safe and private?</h4>

@@ -509,7 +509,7 @@ code {
 .mac-window {
     position: relative;
     z-index: 1;
-    max-width: 960px;
+    max-width: 1040px;
     margin: 0 auto;
     background: #0f1c24;
     border-radius: 16px;
