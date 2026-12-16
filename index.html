@@ -359,6 +359,10 @@
                     <p>Yes! In the <strong>Protection</strong> tab, you can enable macOS Hardware Auto-Wake powered by <code>pmset</code> and choose either a specific automation or the earliest active non-Monthly automation as the wake target. While your Mac is <strong>logged in and asleep</strong> (connected to power), it wakes 2 minutes before dispatch and runs via <code>launchd</code> in the background. Note: if a Mac is completely shut down, macOS stops at the login screen before user LaunchAgents can start.</p>
                 </div>
                 <div class="faq-item">
+                    <h4>How do I completely uninstall Mantis Dispatch?</h4>
+                    <p>Before dragging <strong>Mantis Dispatch.app</strong> to the Trash, open the <strong>Protection</strong> tab to stop active schedules and disable Hardware Auto-Wake (or click <strong>Stop All &amp; Prepare Uninstall</strong> in upcoming v1.3.0+), then quit the app. If you already deleted the app, no messages will be sent because the app binary is gone; to clear any remaining LaunchAgent plists or wake timers, run in Terminal: <code>launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.mantiscorp.schedulerforwhatsapp.job*.plist 2&gt;/dev/null; rm -f ~/Library/LaunchAgents/com.mantiscorp.schedulerforwhatsapp.job*.plist</code>, plus <code>sudo pmset repeat cancel</code> if Auto-Wake was enabled (and optionally <code>rm -rf ~/.whatsapp_scheduler</code> to remove local config and session data).</p>
+                </div>
+                <div class="faq-item">
                     <h4>Is my WhatsApp data safe and private?</h4>
                     <p>100% on-device. Mantis Dispatch executes entirely within your local macOS environment. We never store, intercept, transmit, or inspect your chats, messages, phone numbers, or contacts. All browser sessions remain strictly on your local machine with restricted user-only permissions.</p>
                 </div>
