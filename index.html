@@ -36,7 +36,7 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="hero-container">
-            <div class="badge">🚀 v1.2.0 • Local Scheduled Messaging for macOS • Apple Notarized</div>
+            <div class="badge">🚀 v1.3.0 • Local Scheduled Messaging for macOS • Apple Notarized</div>
             <h1 class="hero-title">
                 Schedule Recurring Messages &amp; Reminders Locally on macOS.
             </h1>
@@ -312,7 +312,7 @@
                     <li>✅ Instant #main Composer Readiness Engine</li>
                     <li>✅ Overlap Protection & Selectable Hardware Auto-Wake</li>
                     <li>✅ Custom Recurrence & Per-Job Time Windows</li>
-                    <li>✅ Apple Notarized macOS App (v1.2.0)</li>
+                    <li>✅ Apple Notarized macOS App (v1.3.0)</li>
                     <li>✅ Free Lifetime Updates & Priority Support</li>
                 </ul>
 
@@ -360,7 +360,7 @@
                 </div>
                 <div class="faq-item">
                     <h4>How do I completely uninstall Mantis Dispatch?</h4>
-                    <p>Before dragging <strong>Mantis Dispatch.app</strong> to the Trash, open the <strong>Protection</strong> tab to stop active schedules and disable Hardware Auto-Wake (or click <strong>Stop All &amp; Prepare Uninstall</strong> in upcoming v1.3.0+), then quit the app. If you already deleted the app, no messages will be sent because the app binary is gone; to clear any remaining LaunchAgent plists or wake timers, run in Terminal: <code>launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.mantiscorp.schedulerforwhatsapp.job*.plist 2&gt;/dev/null; rm -f ~/Library/LaunchAgents/com.mantiscorp.schedulerforwhatsapp.job*.plist</code>, plus <code>sudo pmset repeat cancel</code> if Auto-Wake was enabled (and optionally <code>rm -rf ~/.whatsapp_scheduler</code> to remove local config and session data).</p>
+                    <p>Before dragging <strong>Mantis Dispatch.app</strong> to the Trash, open the <strong>Protection</strong> tab and click <strong>Clean Uninstall → Stop All &amp; Prepare Uninstall</strong> (which stops all active schedules and disables Hardware Auto-Wake), then quit the app. If you already deleted the app, no messages will be sent because the app binary is gone; to clear any remaining LaunchAgent plists or wake timers, run in Terminal: <code>launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.mantiscorp.schedulerforwhatsapp.job*.plist 2&gt;/dev/null; rm -f ~/Library/LaunchAgents/com.mantiscorp.schedulerforwhatsapp.job*.plist</code>, plus <code>sudo pmset repeat cancel</code> if Auto-Wake was enabled (and optionally <code>rm -rf ~/.whatsapp_scheduler</code> to remove local config and session data).</p>
                 </div>
                 <div class="faq-item">
                     <h4>Is my WhatsApp data safe and private?</h4>
